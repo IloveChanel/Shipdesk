@@ -1,0 +1,15 @@
+name = "shipdesk-license-api"
+main = "license-entry.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shipdesk-licenses"
+database_id = "783002c5-d6cc-4b49-8e6a-839fd7a14f91"
+
+[vars]
+ALLOWED_APPS = "shipdesk,domainguard,bundle"
+PRICE_MAP_JSON = '{"shipdesk":{"priceId":"price_1Uai1U8iPFK6atZjSswEuyWe","mode":"subscription"}}'
+
+# STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET are managed as Worker secrets.
